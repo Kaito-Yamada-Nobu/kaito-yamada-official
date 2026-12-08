@@ -1,0 +1,1199 @@
+/* ヘッダー */
+header {
+    width: 100%;
+    padding: 25px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+    border-bottom: 1px solid #ddd;
+}
+/*名前*/
+.header-left h1 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 500;
+}
+
+.header-left p {
+    margin: 5px 0 0;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+/*ナビゲーション*/
+.header-nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.header-nav a {
+    color: #000;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: opacity 0.3s;
+}
+.main-visual {
+    width: 100%;
+    height: 100vh;
+}
+.slideshow {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+.slideshow img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center center;
+
+    opacity: 0;
+    animation: slideshow 15s infinite ;
+}
+.slideshow img:nth-child(1) {
+    animation-delay: 0s;
+}
+.slideshow img:nth-child(2) {
+    animation-delay: 5s;
+}
+.slideshow img:nth-child(3) {
+    animation-delay: 10s;
+}
+@keyframes slideshow {
+    0% {
+        opacity: 0;
+    }
+    8% {
+        opacity: 1;
+    }
+    30% {
+        opacity: 1;
+    }
+    38% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 0;
+    }
+}
+.header-nav a:hover {
+    opacity: 0.5;
+}
+.news {
+    max-width: 900px;
+    margin: 80px auto;
+    padding: 0 30px;
+}
+.news h2 {
+    margin: 0 0 30px;
+    font-size: 28px;
+    font-weight: 400;
+    letter-spacing: 3px;
+}
+.news ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.news li {
+    padding: 15px 0;
+    border-bottom: 1px solid #ddd;
+    font-size: 14px;
+}
+.news li span {
+    margin-right: 25px;
+    color: #888;
+    font-size: 13px;
+}
+#profile {
+    max-width: 900px;
+    margin: 120px auto;
+    padding: 0 30px;
+}
+#profile h2 {
+    margin: 0 0 50px;
+    font-size: 28px;
+    font-weight: 400;
+    letter-spacing: 3px;
+}
+#profile h3 {
+    margin: 35px 0 15px;
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+#profile > p {
+    max-width: 700px;
+    line-height: 2;
+    font-size: 15px;
+}
+#profile ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+#profile li {
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+#profile .profile-more {
+    margin-top: 35px;
+    text-align: right;
+}
+#profile .profile-more a {
+    color: #000;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: opacity 0.3s;
+}
+#profile .profile-more a:hover {
+    opacity: 0.5;
+}
+#works {
+    max-width: 900px;
+    margin: 120px auto;
+    padding: 0 30px;
+}
+#works h2 {
+    margin: 0 0 50px;
+    font-size: 28px;
+    font-weight: 400;
+    letter-spacing: 3px;
+}
+#works h3 {
+    margin: 45px 0 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ddd;
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: 2px;
+}
+#works ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+#works li {
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #333;
+}
+#works h3:first-of-type {
+    margin-top: 0;
+}
+#photo {
+    max-width: 900px;
+    margin: 120px auto;
+    padding: 0 30px;
+    box-sizing: border-box;
+}
+#photo h2 {
+    margin: 0 0 30px;
+    font-size: 28px;
+    font-weight: 400;
+    letter-spacing: 3px;
+}
+#photo > p:not(.photo-more) {
+    margin: 0 0 40px;
+    font-size: 15px;
+    line-height: 2;
+    color: #555;
+}
+.photo-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.photo-gallery img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    transition: opacity 0.3s;
+}
+.photo-gallery img:hover {
+    opacity: 0.7;
+}
+.photo-more {
+    margin-top: 35px;
+    text-align: right;
+}
+.photo-more a {
+    color: #000;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: opacity 0.3s;
+}
+.photo-more a:hover {
+    opacity: 0.5;
+}
+/* OIL PAINTING */
+#oilpainting {
+    max-width: 900px;
+    margin: 120px auto;
+    padding: 0 30px;
+    box-sizing: border-box;
+}
+#oilpainting h2 {
+    margin: 0 0 30px;
+    font-size: 28px;
+    font-weight: 400;
+    letter-spacing: 3px;
+}
+#oilpainting > p:not(.painting-more) {
+    margin: 0 0 40px;
+    font-size: 15px;
+    line-height: 2;
+    color: #555;
+}
+.painting-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.painting-gallery img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    transition: opacity 0.3s;
+}
+.painting-gallery img:hover {
+    opacity: 0.7;
+}
+.painting-more {
+    margin-top: 35px;
+    text-align: right;
+}
+.painting-more a {
+    color: #000;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: opacity 0.3s;
+}
+.painting-more a:hover {
+    opacity: 0.5;
+}
+/* CONTACT */
+#contact {
+    max-width: 900px;
+    margin: 120px auto;
+    padding: 0 30px;
+    box-sizing: border-box;
+}
+#contact h2 {
+    margin: 0 0 30px;
+    font-size: 28px;
+    font-weight: 400;
+    letter-spacing: 3px;
+}
+#contact > p {
+    margin: 0 0 25px;
+    font-size: 15px;
+    line-height: 2;
+    color: #555;
+}
+#contact a {
+    color: #000;
+    text-decoration: none;
+    border-bottom: 1px solid #ccc;
+    transition: opacity 0.3s;
+}
+#contact a:hover {
+    opacity: 0.5;
+}
+/* FOOTER */
+footer {
+    margin-top: 120px;
+    padding: 25px 30px;
+    border-top: 1px solid #ddd;
+    text-align: center;
+}
+footer p {
+    margin: 0;
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: #888;
+}
+/* スマホ表示 */
+@media (max-width: 768px) {
+    header {
+        padding: 20px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+    .header-nav {
+        width: 100%;
+    }
+    .header-nav ul {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+    .photo-gallery,
+    .painting-gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+    .photo-gallery img,
+    .painting-gallery img {
+        height: 200px;
+    }
+}
+/* ==============================
+   WORKS ARCHIVE
+============================== */
+.works-header {
+    display: block;
+    text-align: center;
+    padding: 100px 20px 60px;
+}
+.works-header h1 {
+    font-size: 36px;
+    font-weight: 400;
+    letter-spacing: 0.2em;
+    margin-bottom: 12px;
+}
+.works-header p {
+    font-size: 12px;
+    letter-spacing: 0.3em;
+    margin-bottom: 35px;
+}
+.works-header nav a {
+    color: inherit;
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    text-decoration: none;
+    border-bottom: 1px solid currentColor;
+    padding-bottom: 5px;
+}
+.works-archive {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 30px 100px;
+}
+.works-archive > h2,
+.photo-archive > h2 {
+    font-size: 24px;
+    font-weight: 400;
+    letter-spacing: 0.2em;
+    text-align: center;
+    margin-bottom: 15px;
+}
+.works-intro,
+.photo-archive > p {
+    text-align: center;
+    font-size: 13px;
+    letter-spacing: 0.1em;
+    margin-bottom: 70px;
+}
+.works-year {
+    margin-bottom: 70px;
+}
+.works-year h3 {
+    font-size: 28px;
+    font-weight: 400;
+    letter-spacing: 0.1em;
+    border-bottom: 1px solid #999;
+    padding-bottom: 15px;
+    margin-bottom: 0;
+}
+.works-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.works-list li {
+    padding: 25px 5px;
+    border-bottom: 1px solid #ddd;
+}
+.work-category {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    color: #777;
+    margin-bottom: 10px;
+}
+.works-list li p {
+    font-size: 15px;
+    line-height: 1.9;
+    margin: 0;
+}
+.photo-archive {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 60px 30px 100px;
+}
+.works-footer {
+    text-align: center;
+    padding: 30px 20px;
+    border-top: 1px solid #ddd;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+}
+/* スマートフォン対応 */
+@media (max-width: 600px) {
+    .works-header {
+        padding: 70px 20px 40px;
+    }
+    .works-header h1 {
+        font-size: 26px;
+    }
+    .works-archive {
+        padding: 30px 20px 70px;
+    }
+    .works-archive > h2,
+    .photo-archive > h2 {
+        font-size: 20px;
+    }
+    .works-intro,
+    .photo-archive > p {
+        margin-bottom: 45px;
+    }
+    .works-year {
+        margin-bottom: 50px;
+    }
+    .works-year h3 {
+        font-size: 24px;
+    }
+    .works-list li {
+        padding: 20px 3px;
+    }
+    .works-list li p {
+        font-size: 14px;
+    }
+    .photo-archive {
+        padding: 40px 20px 70px;
+    }
+}
+/* PHOTO ARCHIVE */
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+.photo-item {
+    margin: 0;
+    min-width: 0;
+}
+.photo-item img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+.photo-item video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background: #000;
+}
+.photo-item figcaption {
+    padding-top: 15px;
+}
+.photo-item figcaption span {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    color: #777;
+    margin-bottom: 8px;
+}
+.photo-item figcaption h3 {
+    margin: 0 0 8px;
+    font-size: 15px;
+    font-weight: normal;
+    line-height: 1.8;
+}
+.photo-item figcaption p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.8;
+    color: #666;
+}
+/* スマートフォン */
+@media (max-width: 600px) {
+    .photo-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
+/* 作品ごとの写真グループ */
+.photo-work {
+    margin-top: 45px;
+    width: 100%;
+}
+.photo-work-heading {
+    margin-bottom: 18px;
+}
+.photo-work-heading span {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    color: #777;
+}
+.photo-work-heading h3 {
+    margin: 8px 0 0;
+    font-size: 16px;
+    font-weight: normal;
+    line-height: 1.8;
+}
+/* 1作品に複数写真がある場合 */
+.photo-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    align-items: start;
+}
+.photo-gallery img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+/* スマホでも横2枚にする */
+@media (max-width: 600px) {
+    .photo-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+}
+/* 特定の作品を横幅いっぱいに表示 */
+.photo-work-wide {
+    grid-column: 1 / -1;
+}
+.photo-item iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 9 / 16;
+    height: auto;
+    border: none;
+    background: #000;
+}
+/* ===== PROFILE PAGE ===== */
+.profile-header {
+    text-align: center;
+    padding: 100px 20px 60px;
+    border-bottom: 1px solid #ddd;
+    display: block;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+.profile-eyebrow,
+.profile-number {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #777;
+}
+.profile-header h1 {
+    font-size: 36px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    margin: 20px 0 8px;
+}
+.profile-name-en {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #777;
+}
+.profile-header nav {
+    margin-top: 35px;
+}
+.profile-header nav a,
+.profile-back a {
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: #222;
+    text-decoration: none;
+    border-bottom: 1px solid #999;
+    padding-bottom: 5px;
+}
+.profile-main {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 20px 30px 100px;
+}
+.profile-section {
+    padding: 45px 0;
+    border-bottom: 1px solid #ddd;
+}
+.profile-section h2 {
+    font-size: 21px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    margin: 12px 0 28px;
+}
+.profile-data {
+    margin: 0;
+}
+.profile-data > div {
+    display: grid;
+    grid-template-columns: 180px minmax(0, 1fr);
+    gap: 20px;
+    padding: 17px 0;
+    border-bottom: 1px solid #eee;
+}
+.profile-data dt {
+    font-size: 13px;
+    color: #777;
+}
+.profile-data dd {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+.profile-skill-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.profile-skill-list li {
+    padding: 18px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 15px;
+}
+.profile-note {
+    font-size: 11px;
+    line-height: 1.8;
+    color: #777;
+}
+.profile-back {
+    text-align: center;
+    padding-top: 45px;
+}
+@media (max-width: 600px) {
+    .profile-header {
+        padding: 70px 20px 45px;
+    }
+    .profile-header h1 {
+        font-size: 29px;
+    }
+    .profile-main {
+        padding: 10px 22px 70px;
+    }
+    .profile-data > div {
+        grid-template-columns: 110px minmax(0, 1fr);
+        gap: 12px;
+    }
+    .profile-section h2 {
+        font-size: 18px;
+    }
+}
+/* ===== ACTING PHILOSOPHY ===== */
+.acting-message {
+    max-width: 680px;
+}
+.acting-message p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 2.2;
+    color: #444;
+}
+.acting-message .acting-lead {
+    margin-bottom: 25px;
+    font-size: 17px;
+    line-height: 2;
+    color: #222;
+}
+.acting-goal {
+    margin-top: 45px;
+    padding: 28px 30px;
+    border: 1px solid #ddd;
+}
+.acting-goal-label {
+    margin: 0 0 12px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #777;
+}
+.acting-goal h3 {
+    margin: 0 0 15px;
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+.acting-goal > p:last-child {
+    margin: 0;
+    font-size: 14px;
+    line-height: 2;
+    color: #444;
+}
+/* スマートフォン対応 */
+@media (max-width: 600px) {
+    .acting-message .acting-lead {
+        font-size: 16px;
+    }
+    .acting-goal {
+        margin-top: 35px;
+        padding: 22px 20px;
+    }
+    .acting-goal h3 {
+        font-size: 17px;
+    }
+}
+/* ==============================
+   PHOTO PAGE
+============================== */
+.photo-page {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 30px 100px;
+    box-sizing: border-box;
+}
+.photo-intro {
+    text-align: center;
+    margin-bottom: 50px;
+}
+.photo-intro h2 {
+    font-size: 24px;
+    font-weight: 400;
+    letter-spacing: 0.2em;
+    margin-bottom: 15px;
+}
+.photo-intro p {
+    font-size: 13px;
+    letter-spacing: 0.1em;
+    color: #777;
+}
+/* メイン写真 */
+.photo-feature {
+    margin-bottom: 50px;
+}
+.photo-feature a,
+.photo-card a {
+    display: block;
+    overflow: hidden;
+}
+.photo-feature img {
+    display: block;
+    width: 100%;
+    max-height: 680px;
+    object-fit: contain;
+    background: #f5f5f5;
+    transition: opacity 0.3s;
+}
+.photo-feature img:hover,
+.photo-card img:hover {
+    opacity: 0.8;
+}
+/* 撮影者表記 */
+.photo-credit {
+    margin: 12px 0 0;
+    text-align: right;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    color: #888;
+}
+/* 写真グリッド */
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 35px 25px;
+}
+.photo-card {
+    margin: 0;
+    min-width: 0;
+}
+.photo-card img {
+    display: block;
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    transition: opacity 0.3s;
+}
+.photo-card figcaption {
+    margin-top: 10px;
+    text-align: right;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    color: #888;
+}
+/* HOMEリンク */
+.photo-back {
+    margin-top: 80px;
+    text-align: center;
+}
+.photo-back a {
+    color: #000;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    border-bottom: 1px solid #aaa;
+    padding-bottom: 7px;
+    transition: opacity 0.3s;
+}
+.photo-back a:hover {
+    opacity: 0.5;
+}
+/* 拡大表示 */
+.photo-lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.92);
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    box-sizing: border-box;
+}
+.photo-lightbox.is-open {
+    display: flex;
+}
+.photo-lightbox img {
+    max-width: 100%;
+    max-height: 90vh;
+    object-fit: contain;
+}
+.lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    border: none;
+    background: none;
+    color: white;
+    font-size: 40px;
+    cursor: pointer;
+}
+/* スマートフォン */
+@media (max-width: 768px) {
+    .photo-page {
+        padding: 30px 20px 70px;
+    }
+    .photo-intro h2 {
+        font-size: 20px;
+    }
+    .photo-feature {
+        margin-bottom: 35px;
+    }
+    .photo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px 12px;
+    }
+    .photo-card img {
+        height: 240px;
+    }
+    .photo-back {
+        margin-top: 60px;
+    }
+}
+@media (max-width: 400px) {
+    .photo-card img {
+        height: 190px;
+    }
+}
+
+/* =========================
+   PHOTO - PORTRAITS
+========================= */
+
+.photo-section-heading {
+    margin-bottom: 70px;
+    text-align: center;
+}
+
+.photo-section-heading h2 {
+    font-size: 32px;
+    font-weight: 400;
+    letter-spacing: 0.18em;
+}
+
+.portrait-group {
+    max-width: 900px;
+    margin: 0 auto 100px;
+}
+
+.portrait-feature img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.portrait-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.portrait-gallery img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+}
+
+.portrait-credit {
+    margin-top: 18px;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    color: #777;
+    text-align: right;
+}
+
+.portrait-credit span {
+    display: block;
+    margin-top: 5px;
+    font-size: 10px;
+    letter-spacing: 0.05em;
+}
+
+@media (max-width: 600px) {
+    .photo-section-heading {
+        margin-bottom: 45px;
+    }
+
+    .portrait-group {
+        margin-bottom: 65px;
+    }
+
+    .portrait-gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+    }
+}
+
+/* =========================
+   PHOTO - SELF PORTRAITS
+========================= */
+
+.self-portrait-section {
+    max-width: 900px;
+    margin: 0 auto 120px;
+}
+
+.self-portrait-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.self-portrait-item {
+    margin: 0;
+}
+
+.self-portrait-item img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+
+/* =========================
+   PHOTO - ULTRAMAN
+========================= */
+
+.ultraman-section {
+    max-width: 900px;
+    margin: 0 auto 100px;
+}
+
+.ultraman-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.ultraman-item {
+    margin: 0;
+}
+
+.ultraman-item img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+/* ==============================
+   OIL PAINTING PAGE
+============================== */
+.oil-painting-page {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 30px 100px;
+    box-sizing: border-box;
+}
+/* ページ紹介 */
+.oil-painting-intro {
+    text-align: center;
+    margin-bottom: 70px;
+}
+.oil-painting-intro h2 {
+    font-size: 24px;
+    font-weight: 400;
+    letter-spacing: 0.2em;
+    margin-bottom: 15px;
+}
+.oil-painting-intro p {
+    font-size: 13px;
+    letter-spacing: 0.1em;
+    color: #777;
+}
+/* ARTWORKS見出し */
+.oil-painting-section {
+    max-width: 900px;
+    margin: 0 auto;
+}
+.oil-painting-section .photo-section-heading {
+    margin-bottom: 50px;
+}
+/* 作品カード */
+.oil-painting-card {
+    margin-bottom: 100px;
+}
+/* 作品画像 */
+.oil-painting-image {
+    width: 100%;
+    margin-bottom: 25px;
+}
+.oil-painting-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 750px;
+    object-fit: contain;
+    margin: 0 auto;
+}
+/* 作品情報 */
+.oil-painting-info {
+    max-width: 750px;
+    margin: 0 auto;
+}
+.oil-painting-info h3 {
+    margin: 0 0 25px;
+    font-size: 22px;
+    font-weight: 400;
+    letter-spacing: 0.08em;
+}
+/* 完成日・サイズ・モデル */
+.oil-painting-details {
+    margin: 0 0 30px;
+}
+.oil-painting-details > div {
+    display: grid;
+    grid-template-columns: 130px minmax(0, 1fr);
+    gap: 15px;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+}
+.oil-painting-details dt {
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    color: #777;
+}
+.oil-painting-details dd {
+    margin: 0;
+    font-size: 13px;
+    color: #333;
+}
+/* キャプション */
+.oil-painting-caption {
+    max-width: 680px;
+}
+.oil-painting-caption p {
+    margin: 0 0 20px;
+    font-size: 14px;
+    line-height: 2.2;
+    color: #555;
+}
+/* HOMEリンク */
+.oil-painting-page .photo-back {
+    margin-top: 80px;
+}
+/* スマートフォン */
+@media (max-width: 768px) {
+    .oil-painting-page {
+        padding: 30px 20px 70px;
+    }
+    .oil-painting-intro {
+        margin-bottom: 50px;
+    }
+    .oil-painting-intro h2 {
+        font-size: 20px;
+    }
+    .oil-painting-section .photo-section-heading {
+        margin-bottom: 35px;
+    }
+    .oil-painting-card {
+        margin-bottom: 70px;
+    }
+    .oil-painting-info h3 {
+        font-size: 19px;
+    }
+    .oil-painting-details > div {
+        grid-template-columns: 105px minmax(0, 1fr);
+        gap: 10px;
+    }
+    .oil-painting-caption p {
+        font-size: 13px;
+    }
+}
+/* =========================
+   PHOTO - MOBILE
+========================= */
+@media (max-width: 600px) {
+    .self-portrait-section,
+    .ultraman-section {
+        margin-bottom: 75px;
+    }
+    .self-portrait-gallery,
+    .ultraman-gallery {
+        gap: 8px;
+    }
+}
+
+/* YouTube Video */
+
+.video-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: #000;
+}
+
+.video-container iframe {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    border: none;
+}
+
+/* YouTube Video */
+
+.video-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: #000;
+}
+
+.video-container iframe {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    border: none;
+}
+
+/* YouTube Shorts */
+.video-short {
+    aspect-ratio: 9 / 16;
+    max-width: 360px;
+    margin: 0 auto;
+}
